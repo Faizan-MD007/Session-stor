@@ -22,7 +22,7 @@
     },
     {
       "name": "creds.json",
-      "content": "{\"noiseKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"MBT3pC2mSRXmbUDLQMMqF9N4OncPR6klPAY2d+BKYHc=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"LQH2YLt5q89CmcIILjwbPf2QEaKdOInrCXRSk1cSyWQ=\"}},\"pairingEphemeralKeyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"UBdHNfSt5bfKnPsIXHt9Ebqxt3aqZ1Ta7l/GiiPiGH8=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"GnAf81EpbY8GQLVslPmGGlhUyILrT8pMY9D5ZSr0vDI=\"}},\"signedIdentityKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"6FkoKqlBAqok9HkE18eyerkvK3fNgHGrTlXV/fJrC0w=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"++r0F+1QmYv+Tugu5CuTMDUJzRRxPacBLsEly+bAKHY=\"}},\"signedPreKey\":{\"keyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"ONuP2tekHwaXY5Ujy+30iHcfmJjKjuxE1dcydXT7t28=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"l1TmtV/y8Ef+7w02t4nQUshZMKLuO3xwBlzg4yhGzRI=\"}},\"signature\":{\"type\":\"Buffer\",\"data\":\"u37TacTs0mVSybT0KIhpoLiMsP67bw+iHo9mtgSnl6q6odRnRcSMBPgXDDHKv7nH8fda9TpLhMUZYSJCaMslhw==\"},\"keyId\":1},\"registrationId\":28,\"advSecretKey\":\"dwiHVZgzdeQZnm5J8KP9q0c4aJ+J8cwARyYzqmLfqyw=\",\"processedHistoryMessages\":[{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"ACDB97602B4B7EED8B94B516EEC5CD58\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146662},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"ACE20BF69A1F536A9198B8AA9DCA051C\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146663},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"AC12253DDBC32CDDFEAAA05BC7B5919A\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146663},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"ACADB77303E5B7043FFFD9B0CD579A7B\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146663},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"AC351737D224BE558F8F31B90783D586\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146675}],\"nextPreKeyId\":825,\"firstUnuploadedPreKeyId\":825,\"accountSyncCounter\":1,\"accountSettings\":{\"unarchiveChats\":false},\"registered\":true,\"pairingCode\":\"1262CPE2\",\"me\":{\"id\":\"923321766681:19@s.whatsapp.net\",\"lid\":\"9170375991343:19@lid\",\"name\":\"Jutt\"},\"account\":{\"details\":\"COvA+IYCENqLvNgGGAEgACgA\",\"accountSignatureKey\":\"/6SzzAkypQqjXny5yK9jgQIcR2iv6tduGqi5jJ+gByY=\",\"accountSignature\":\"O1zeTrnBQSWmC5Mllw9PMcp7QjzXX6ojyYuRdntPjevO183Mt/7bqMc4AGCU4th7SM+VrxE/7rxtmbFpoNhPAg==\",\"deviceSignature\":\"HukiXf46UrkC8ECKgkjmDLsDnxMZ8C7Uu0TpXnIzMazXuu63yu7uVx4AakjHNF80FgIsabbOSxMFIOqfqZXfgg==\"},\"signalIdentities\":[{\"identifier\":{\"name\":\"9170375991343:19@lid\",\"deviceId\":0},\"identifierKey\":{\"type\":\"Buffer\",\"data\":\"Bf+ks8wJMqUKo158ucivY4ECHEdor+rXbhqouYyfoAcm\"}}],\"platform\":\"android\",\"routingInfo\":{\"type\":\"Buffer\",\"data\":\"CAUIIwgN\"},\"lastAccountSyncTimestamp\":1796149796,\"lastPropHash\":\"1U1KoA\",\"myAppStateKeyId\":\"AAAAAAWQ\"}"
+      "content": "{\"noiseKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"MBT3pC2mSRXmbUDLQMMqF9N4OncPR6klPAY2d+BKYHc=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"LQH2YLt5q89CmcIILjwbPf2QEaKdOInrCXRSk1cSyWQ=\"}},\"pairingEphemeralKeyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"UBdHNfSt5bfKnPsIXHt9Ebqxt3aqZ1Ta7l/GiiPiGH8=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"GnAf81EpbY8GQLVslPmGGlhUyILrT8pMY9D5ZSr0vDI=\"}},\"signedIdentityKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"6FkoKqlBAqok9HkE18eyerkvK3fNgHGrTlXV/fJrC0w=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"++r0F+1QmYv+Tugu5CuTMDUJzRRxPacBLsEly+bAKHY=\"}},\"signedPreKey\":{\"keyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"ONuP2tekHwaXY5Ujy+30iHcfmJjKjuxE1dcydXT7t28=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"l1TmtV/y8Ef+7w02t4nQUshZMKLuO3xwBlzg4yhGzRI=\"}},\"signature\":{\"type\":\"Buffer\",\"data\":\"u37TacTs0mVSybT0KIhpoLiMsP67bw+iHo9mtgSnl6q6odRnRcSMBPgXDDHKv7nH8fda9TpLhMUZYSJCaMslhw==\"},\"keyId\":1},\"registrationId\":28,\"advSecretKey\":\"dwiHVZgzdeQZnm5J8KP9q0c4aJ+J8cwARyYzqmLfqyw=\",\"processedHistoryMessages\":[{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"ACDB97602B4B7EED8B94B516EEC5CD58\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146662},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"ACE20BF69A1F536A9198B8AA9DCA051C\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146663},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"AC12253DDBC32CDDFEAAA05BC7B5919A\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146663},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"ACADB77303E5B7043FFFD9B0CD579A7B\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146663},{\"key\":{\"remoteJid\":\"9170375991343@lid\",\"fromMe\":true,\"id\":\"AC351737D224BE558F8F31B90783D586\",\"participant\":\"\",\"addressingMode\":\"lid\"},\"messageTimestamp\":1796146675}],\"nextPreKeyId\":830,\"firstUnuploadedPreKeyId\":830,\"accountSyncCounter\":1,\"accountSettings\":{\"unarchiveChats\":false},\"registered\":true,\"pairingCode\":\"1262CPE2\",\"me\":{\"id\":\"923321766681:19@s.whatsapp.net\",\"lid\":\"9170375991343:19@lid\",\"name\":\"Jutt\"},\"account\":{\"details\":\"COvA+IYCENqLvNgGGAEgACgA\",\"accountSignatureKey\":\"/6SzzAkypQqjXny5yK9jgQIcR2iv6tduGqi5jJ+gByY=\",\"accountSignature\":\"O1zeTrnBQSWmC5Mllw9PMcp7QjzXX6ojyYuRdntPjevO183Mt/7bqMc4AGCU4th7SM+VrxE/7rxtmbFpoNhPAg==\",\"deviceSignature\":\"HukiXf46UrkC8ECKgkjmDLsDnxMZ8C7Uu0TpXnIzMazXuu63yu7uVx4AakjHNF80FgIsabbOSxMFIOqfqZXfgg==\"},\"signalIdentities\":[{\"identifier\":{\"name\":\"9170375991343:19@lid\",\"deviceId\":0},\"identifierKey\":{\"type\":\"Buffer\",\"data\":\"Bf+ks8wJMqUKo158ucivY4ECHEdor+rXbhqouYyfoAcm\"}}],\"platform\":\"android\",\"routingInfo\":{\"type\":\"Buffer\",\"data\":\"CAUIIwgN\"},\"lastAccountSyncTimestamp\":1796149796,\"lastPropHash\":\"1U1KoA\",\"myAppStateKeyId\":\"AAAAAAWQ\"}"
     },
     {
       "name": "device-list-102516708634674.json",
@@ -663,6 +663,10 @@
     {
       "name": "identity-key-25353426853977_1.0.json",
       "content": "{\"type\":\"Buffer\",\"data\":\"BeNS8lsuRz8RqWCq0IASFKDU5YlRirkC8voZxx1u7v4H\"}"
+    },
+    {
+      "name": "identity-key-260185645932552_1.0.json",
+      "content": "{\"type\":\"Buffer\",\"data\":\"BdPAaaOPH4+xF2CTYzMMHcLMLBqyB2LHyLoONCLFCboZ\"}"
     },
     {
       "name": "identity-key-260838229303353_1.0.json",
@@ -4241,6 +4245,10 @@
       "content": "\"306934292398\""
     },
     {
+      "name": "lid-mapping-260185645932552_reverse.json",
+      "content": "\"923102226988\""
+    },
+    {
       "name": "lid-mapping-2602884427838_reverse.json",
       "content": "\"923010033310\""
     },
@@ -7415,6 +7423,10 @@
     {
       "name": "lid-mapping-923102042168.json",
       "content": "\"170317582442531\""
+    },
+    {
+      "name": "lid-mapping-923102226988.json",
+      "content": "\"260185645932552\""
     },
     {
       "name": "lid-mapping-923102384707.json",
@@ -14853,10 +14865,6 @@
       "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"0B8BMXYzgXSWnE2B/+h+rPfCexm/YUmT5WW7qk/Kzn4=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"ovFc6Mb6ka3dnHTdPXCrLrJZGVi8vRyrExvSdV90/ks=\"}}"
     },
     {
-      "name": "pre-key-820.json",
-      "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"QHX625ErtByFkn1Q03kpn60tqJzVlRwX4ldoG5r+OGQ=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"R6Fx4sRZm1Y6Wp4aqMmw5FLXOqSHti5lA9yv7lr1Lmc=\"}}"
-    },
-    {
       "name": "pre-key-821.json",
       "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"SN6VJD28Yl5BRuZT21CZ13JvXOisEu6cN2GV/39yDF0=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"LxbW7v7HfAy3gyZtswVoE5Bi1ekblrXTLL4qZvJ7KyA=\"}}"
     },
@@ -14871,6 +14879,26 @@
     {
       "name": "pre-key-824.json",
       "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"wByvN5zYPsQsInAF90CET9zlpOzyo5NEmp9fSpwmkWQ=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"BDx7qjDQfdPs9LZM6d4Btsa5x97OtwyGNwMjD4FxrE4=\"}}"
+    },
+    {
+      "name": "pre-key-825.json",
+      "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"yGAy3al5rODprKhVpSWC2LdBCFAAJ3BYko5/uaNOwU0=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"YfhaFcJUDSg548ivcnYh4rJMlqtQ7XQlrGHQveV6vEI=\"}}"
+    },
+    {
+      "name": "pre-key-826.json",
+      "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"sCh+B/1KCroEhqqJetMc4dE7xtUvpuwYLZ/M9OFs9V0=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"1ixvUJt2ZFducPdwOq/QrlHbB+lsxd/5jpPBRI5u6Ws=\"}}"
+    },
+    {
+      "name": "pre-key-827.json",
+      "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"+MySVYm1kPOqMT/8QM0BegyHDl75YPvJYzmIovjDxEU=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"7ofqfUFM42cwLsoHrS05TzCIFN3BW8r+AAw6I/14Jh4=\"}}"
+    },
+    {
+      "name": "pre-key-828.json",
+      "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"4I/SQdMDeHXj8bd/Ncktf+NdjWFthRXkHWNZ5nt4p0o=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"d0pdVQvcV3Q5svyfggKH9+FhsbtMxpKKd0VleYiKczs=\"}}"
+    },
+    {
+      "name": "pre-key-829.json",
+      "content": "{\"private\":{\"type\":\"Buffer\",\"data\":\"MHZGTO3C0ORPBWEjMOUMYS7oSQJoNSLH9nldaKvMEVU=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"ZfE2fkgKvxuoF9QsJFcL/kA7SOSSR3Y58MTTGEDPJTc=\"}}"
     },
     {
       "name": "pre-key-83.json",
@@ -15122,7 +15150,7 @@
     },
     {
       "name": "sender-key-120363433714099869@g.us--172052162080773_1--0.json",
-      "content": "{\"type\":\"Buffer\",\"data\":\"W3sic2VuZGVyS2V5SWQiOjIwNjMwMjkxNDksInNlbmRlckNoYWluS2V5Ijp7Iml0ZXJhdGlvbiI6Niwic2VlZCI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6WzE3Myw2Niw5Miw2NSwyNDAsMTI1LDc2LDksMjMsNzYsMywxMTksMTgyLDYyLDk2LDIzMCwxMjgsMjA0LDEyLDE5NiwyNDgsMjEyLDIyNywxNjMsMTgzLDUzLDIxMSwyMDIsMjcsOTUsMTU1LDE1OV19fSwic2VuZGVyU2lnbmluZ0tleSI6eyJwdWJsaWMiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOls1LDEyLDExMywyMjEsMTQ5LDIyLDE1MywyNDIsMTMyLDU3LDU5LDEwLDEzMiw2MSwyNTEsMTA3LDEzNiwyOCwxNDUsMTkxLDE1MiwxNywxNzYsMzgsMTc1LDE0NCw0LDU3LDQ5LDE4NywyMjQsNDgsMTZdfSwicHJpdmF0ZSI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6W119fSwic2VuZGVyTWVzc2FnZUtleXMiOltdfSx7InNlbmRlcktleUlkIjoxMTgzMDAxMTMsInNlbmRlckNoYWluS2V5Ijp7Iml0ZXJhdGlvbiI6MTcsInNlZWQiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOlsxNTcsMTY5LDIxMCwxOTcsNDgsMzIsMjE2LDc2LDEwOSwxNiwyNDYsMTU2LDc2LDI0OCwzLDQwLDIyMSwyMDcsNTcsODcsMjMwLDg5LDIyLDMwLDk1LDE0NywyMjMsMjMyLDM2LDc1LDU4LDIwNV19fSwic2VuZGVyU2lnbmluZ0tleSI6eyJwdWJsaWMiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOls1LDI5LDE5NSw0Myw2LDEzNyw4MCwyMjEsMiwxNzYsNzIsMTM4LDgwLDEwMCw0Myw3LDI0NiwxNywzOCw2NiwyMjMsMTYwLDIxOSwxNzksMTY0LDEzMiwxNTQsMTIsMjE0LDE3LDYwLDY2LDJdfSwicHJpdmF0ZSI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6W119fSwic2VuZGVyTWVzc2FnZUtleXMiOltdfSx7InNlbmRlcktleUlkIjoxMDgxNzY0NzY1LCJzZW5kZXJDaGFpbktleSI6eyJpdGVyYXRpb24iOjMsInNlZWQiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOlsyMTIsMjM0LDgsNTQsODYsNjUsMjQsNTUsMzEsMTQ0LDg5LDI1NCwyMjksMTM2LDI0MSwxNTEsMTY0LDk0LDAsOTQsMTM2LDIzOSwzOSwxODksMTU3LDE2NiwxNzAsNzQsMTcyLDksMTgxLDE5NF19fSwic2VuZGVyU2lnbmluZ0tleSI6eyJwdWJsaWMiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOls1LDE4OCw4MiwxMTUsMjIzLDEwOSwxNjgsMTg5LDU0LDIzNyw0MSwxMjMsMjAxLDE2OCwxODEsMTE2LDQ1LDEwLDIzOCw5NCwxOTcsMTE0LDEwOSwyNSwyMzEsMTAsMTQ1LDExMSwxMzYsMCwyMzMsODYsNjVdfSwicHJpdmF0ZSI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6W119fSwic2VuZGVyTWVzc2FnZUtleXMiOltdfV0=\"}"
+      "content": "{\"type\":\"Buffer\",\"data\":\"W3sic2VuZGVyS2V5SWQiOjIwNjMwMjkxNDksInNlbmRlckNoYWluS2V5Ijp7Iml0ZXJhdGlvbiI6Niwic2VlZCI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6WzE3Myw2Niw5Miw2NSwyNDAsMTI1LDc2LDksMjMsNzYsMywxMTksMTgyLDYyLDk2LDIzMCwxMjgsMjA0LDEyLDE5NiwyNDgsMjEyLDIyNywxNjMsMTgzLDUzLDIxMSwyMDIsMjcsOTUsMTU1LDE1OV19fSwic2VuZGVyU2lnbmluZ0tleSI6eyJwdWJsaWMiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOls1LDEyLDExMywyMjEsMTQ5LDIyLDE1MywyNDIsMTMyLDU3LDU5LDEwLDEzMiw2MSwyNTEsMTA3LDEzNiwyOCwxNDUsMTkxLDE1MiwxNywxNzYsMzgsMTc1LDE0NCw0LDU3LDQ5LDE4NywyMjQsNDgsMTZdfSwicHJpdmF0ZSI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6W119fSwic2VuZGVyTWVzc2FnZUtleXMiOltdfSx7InNlbmRlcktleUlkIjoxMTgzMDAxMTMsInNlbmRlckNoYWluS2V5Ijp7Iml0ZXJhdGlvbiI6MTcsInNlZWQiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOlsxNTcsMTY5LDIxMCwxOTcsNDgsMzIsMjE2LDc2LDEwOSwxNiwyNDYsMTU2LDc2LDI0OCwzLDQwLDIyMSwyMDcsNTcsODcsMjMwLDg5LDIyLDMwLDk1LDE0NywyMjMsMjMyLDM2LDc1LDU4LDIwNV19fSwic2VuZGVyU2lnbmluZ0tleSI6eyJwdWJsaWMiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOls1LDI5LDE5NSw0Myw2LDEzNyw4MCwyMjEsMiwxNzYsNzIsMTM4LDgwLDEwMCw0Myw3LDI0NiwxNywzOCw2NiwyMjMsMTYwLDIxOSwxNzksMTY0LDEzMiwxNTQsMTIsMjE0LDE3LDYwLDY2LDJdfSwicHJpdmF0ZSI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6W119fSwic2VuZGVyTWVzc2FnZUtleXMiOltdfSx7InNlbmRlcktleUlkIjoxMDgxNzY0NzY1LCJzZW5kZXJDaGFpbktleSI6eyJpdGVyYXRpb24iOjUsInNlZWQiOnsidHlwZSI6IkJ1ZmZlciIsImRhdGEiOlsyMTYsMjA5LDEzOSw2NCwyMiwyMiwxNjgsMjQ1LDYzLDg0LDE4OCw4OCwxNTYsNDgsNSwxNjQsMTE3LDI0NCwyNDUsNjgsMTIwLDcyLDI5LDEyMywxNCwxMDYsMjI4LDI0NiwxNzUsNTksNDYsMTg2XX19LCJzZW5kZXJTaWduaW5nS2V5Ijp7InB1YmxpYyI6eyJ0eXBlIjoiQnVmZmVyIiwiZGF0YSI6WzUsMTg4LDgyLDExNSwyMjMsMTA5LDE2OCwxODksNTQsMjM3LDQxLDEyMywyMDEsMTY4LDE4MSwxMTYsNDUsMTAsMjM4LDk0LDE5NywxMTQsMTA5LDI1LDIzMSwxMCwxNDUsMTExLDEzNiwwLDIzMyw4Niw2NV19LCJwcml2YXRlIjp7InR5cGUiOiJCdWZmZXIiLCJkYXRhIjpbXX19LCJzZW5kZXJNZXNzYWdlS2V5cyI6W119XQ==\"}"
     },
     {
       "name": "sender-key-120363433714099869@g.us--186728702845078_1--0.json",
@@ -15567,6 +15595,10 @@
     {
       "name": "session-260018058326242_1.0.json",
       "content": "{\"_sessions\":{\"BQ9Oa8onzFEefOuXCbO/kf4gINWv6BC9frohYLUHPsJr\":{\"registrationId\":1551701427,\"currentRatchet\":{\"ephemeralKeyPair\":{\"pubKey\":\"BUgxIqe+kTm6BDHgESRP1sryZOZ6YPzTAuU588hb+Uky\",\"privKey\":\"yLaWHcyodmG7W+bJDE4DziuMDerdUYmqt7kjV1tA8WE=\"},\"lastRemoteEphemeralKey\":\"BQ/qYxFAPr/CRSduAzVTcr76Ga+KyuvUViQAq1E2Oil9\",\"previousCounter\":0,\"rootKey\":\"G2cGk25Jb1C6FCuiDruhTldyWO0xnWHnoDevvttlrQY=\"},\"indexInfo\":{\"baseKey\":\"BQ9Oa8onzFEefOuXCbO/kf4gINWv6BC9frohYLUHPsJr\",\"baseKeyType\":1,\"closed\":-1,\"used\":1796192771405,\"created\":1796192771405,\"remoteIdentityKey\":\"BYRNLcREumBy6cf4v8Y/my9tPJKPomYQ8GXD5OBd+9cc\"},\"_chains\":{\"BUgxIqe+kTm6BDHgESRP1sryZOZ6YPzTAuU588hb+Uky\":{\"chainKey\":{\"counter\":5,\"key\":\"FGnXoPwyZlB4m523QS5WvJjNmQaSYUZJHuP/aTve8/Q=\"},\"chainType\":1,\"messageKeys\":{}}},\"pendingPreKey\":{\"signedKeyId\":7284712,\"baseKey\":\"BQ9Oa8onzFEefOuXCbO/kf4gINWv6BC9frohYLUHPsJr\",\"preKeyId\":9209493}}},\"version\":\"v1\"}"
+    },
+    {
+      "name": "session-260185645932552_1.0.json",
+      "content": "{\"_sessions\":{\"BckhYqVgAWifBrsUu83LGXjXERjejc7U/vTHxRfDjMp+\":{\"registrationId\":1953488793,\"currentRatchet\":{\"ephemeralKeyPair\":{\"pubKey\":\"BTr7gQsmb9LS3ZIwaga0y5RBN9vIfSmEku9/Hx7aSi94\",\"privKey\":\"6KBL4XVsYmz4omUnSD5+5y/dmH2D8+9lh7da0R1m1n0=\"},\"lastRemoteEphemeralKey\":\"BW+qy7h3AkmOU76rXCiYYT5t89M4L84/9EFTw+V4PFUx\",\"previousCounter\":0,\"rootKey\":\"Mw/ze0WGISng8duVJk2w9EDbXTOWIPEr8g6VZnuxnt0=\"},\"indexInfo\":{\"baseKey\":\"BckhYqVgAWifBrsUu83LGXjXERjejc7U/vTHxRfDjMp+\",\"baseKeyType\":2,\"closed\":-1,\"used\":1796198006510,\"created\":1796198006510,\"remoteIdentityKey\":\"BdPAaaOPH4+xF2CTYzMMHcLMLBqyB2LHyLoONCLFCboZ\"},\"_chains\":{\"BW+qy7h3AkmOU76rXCiYYT5t89M4L84/9EFTw+V4PFUx\":{\"chainKey\":{\"counter\":0,\"key\":\"OdlbwHV+m3pdoz/NmThPZ/zJZYyPGWvLmUGl7XiPgvs=\"},\"chainType\":2,\"messageKeys\":{}},\"BTr7gQsmb9LS3ZIwaga0y5RBN9vIfSmEku9/Hx7aSi94\":{\"chainKey\":{\"counter\":-1,\"key\":\"njGjSGnyt0ixPBgPvljAFWpOIeeF/Qp5kiuxadpQyYc=\"},\"chainType\":1,\"messageKeys\":{}}}}},\"version\":\"v1\"}"
     },
     {
       "name": "session-260838229303353_1.0.json",
@@ -16115,8 +16147,8 @@
         "messageTimestamp": 1796146675
       }
     ],
-    "nextPreKeyId": 825,
-    "firstUnuploadedPreKeyId": 825,
+    "nextPreKeyId": 830,
+    "firstUnuploadedPreKeyId": 830,
     "accountSyncCounter": 1,
     "accountSettings": {
       "unarchiveChats": false
@@ -16155,5 +16187,5 @@
     "lastPropHash": "1U1KoA",
     "myAppStateKeyId": "AAAAAAWQ"
   },
-  "savedAt": 1796197976361
+  "savedAt": 1796198039481
 }
