@@ -1,0 +1,68 @@
+{
+  "files": [
+    {
+      "name": "creds.json",
+      "content": "{\"noiseKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"mGYtenQ2QhLQIG71cT/1kCCakKFbg+Wfh75jG/zdh28=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"6miH95R//BppRk7ifjWDlIpckQv684RgGHuSLqbwJSA=\"}},\"pairingEphemeralKeyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"QCHQTosv4mpr2yMjXohedkyZfbqQkXTlwqq2BEpopkg=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"Hp2tZk6el+0CxDl+jJS17GIqoyDbIdZPAHWPopf8U2o=\"}},\"signedIdentityKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"uJ4AM9IIcVziOkclZ0G7oz5ytohKyAxa7uLXNVtHr00=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"angbxnSmjSwVm6zFSlS27g3mHuVrGDQbvFnaaARMpyA=\"}},\"signedPreKey\":{\"keyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"MLAZ+Rn+3MFxQG2WVI70IX/NYldifl6ExEDY+mRGrEA=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"qeMsA5SmA1Ce8Rhe5xsl63LEcoREKvJ3fuhVDmdFaXA=\"}},\"signature\":{\"type\":\"Buffer\",\"data\":\"n1oMR+zzSKPlUk8pmka2PyQao0yuUB9QtgzDN5mQpD5zSy0WPFnxlCtXlsOfnS+w54zzXTw7kXKp16VUHDbICg==\"},\"keyId\":1},\"registrationId\":133,\"advSecretKey\":\"XvWt3j9D+Nm4h8niJZswetMtlp0v/FngbdlHiA2S1KU=\",\"processedHistoryMessages\":[],\"nextPreKeyId\":1,\"firstUnuploadedPreKeyId\":1,\"accountSyncCounter\":0,\"accountSettings\":{\"unarchiveChats\":false},\"registered\":false}"
+    }
+  ],
+  "creds": {
+    "noiseKey": {
+      "private": {
+        "type": "Buffer",
+        "data": "mGYtenQ2QhLQIG71cT/1kCCakKFbg+Wfh75jG/zdh28="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "6miH95R//BppRk7ifjWDlIpckQv684RgGHuSLqbwJSA="
+      }
+    },
+    "pairingEphemeralKeyPair": {
+      "private": {
+        "type": "Buffer",
+        "data": "QCHQTosv4mpr2yMjXohedkyZfbqQkXTlwqq2BEpopkg="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "Hp2tZk6el+0CxDl+jJS17GIqoyDbIdZPAHWPopf8U2o="
+      }
+    },
+    "signedIdentityKey": {
+      "private": {
+        "type": "Buffer",
+        "data": "uJ4AM9IIcVziOkclZ0G7oz5ytohKyAxa7uLXNVtHr00="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "angbxnSmjSwVm6zFSlS27g3mHuVrGDQbvFnaaARMpyA="
+      }
+    },
+    "signedPreKey": {
+      "keyPair": {
+        "private": {
+          "type": "Buffer",
+          "data": "MLAZ+Rn+3MFxQG2WVI70IX/NYldifl6ExEDY+mRGrEA="
+        },
+        "public": {
+          "type": "Buffer",
+          "data": "qeMsA5SmA1Ce8Rhe5xsl63LEcoREKvJ3fuhVDmdFaXA="
+        }
+      },
+      "signature": {
+        "type": "Buffer",
+        "data": "n1oMR+zzSKPlUk8pmka2PyQao0yuUB9QtgzDN5mQpD5zSy0WPFnxlCtXlsOfnS+w54zzXTw7kXKp16VUHDbICg=="
+      },
+      "keyId": 1
+    },
+    "registrationId": 133,
+    "advSecretKey": "XvWt3j9D+Nm4h8niJZswetMtlp0v/FngbdlHiA2S1KU=",
+    "processedHistoryMessages": [],
+    "nextPreKeyId": 1,
+    "firstUnuploadedPreKeyId": 1,
+    "accountSyncCounter": 0,
+    "accountSettings": {
+      "unarchiveChats": false
+    },
+    "registered": false
+  },
+  "savedAt": 1796738928377
+}
